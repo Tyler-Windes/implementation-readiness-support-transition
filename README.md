@@ -1,18 +1,8 @@
 # Implementation Readiness & Support Transition
 
-> **Synthetic, fictional, platform-neutral work sample. No real client, production implementation, user testing, deployment, training delivery, support operation, or business outcome is represented.**
+A fictional service request moved through intake, assignment, validation, and handoff. Two of the eight modeled tests initially failed: clarification left the completeness result stale, and closure could bypass a requester decision. The bounded corrections and both passing retests are recorded in the [UAT register](evidence/uat-cases-results.csv) and [defect register](evidence/defect-retests.csv).
 
-## Relationship to the IRW case study
-
-This repository is the platform-neutral foundation of the Implementation Readiness and Support Transition project family. It uses eight synthetic validation cases and an eight-state modeled lifecycle.
-
-The related Implementation Readiness Workspace (IRW) applies the same problem area in Jira and Confluence through a separate six-state workflow, ten requirements, and ten UAT cases. Those are distinct evidence sets; the IRW work does not replace this repository's foundation model.
-
-[Read the combined IRW case study](https://tyler-windes.com/irw/).
-
-This repository shows how a consultant or systems analyst can turn an ambiguous internal service-request process into a reviewable implementation lifecycle. The modeled current state relies on email and a shared tracker; minimum intake content is mixed with later clarification, routing depends on individual judgment, ownership can become unclear, status communication is inconsistent, and closure can lose support context.
-
-The work focuses on the decisions around implementation—not on claiming that a platform was configured. It connects discovery and requirements to configuration readiness, RAID decisions, synthetic UAT, defect correction and retest, go/no-go and rollback logic, role enablement, a three-day hypercare model, support triage, runbooks, and ownership handoff.
+This repository is the platform-neutral foundation. The [separate Jira and Confluence case](https://tyler-windes.com/irw/) uses six workflow states and ten separate fictional UAT cases.
 
 ## What the model changes
 

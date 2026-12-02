@@ -80,7 +80,6 @@ Role guidance describes the changed behavior for Requester, Request Coordinator,
 5. [Cutover and smoke checks](evidence/cutover-go-no-go-rollback-smoke-checks.csv)
 6. [Role guidance](docs/role-based-quick-reference.md) and [support runbooks](docs/support-runbooks-and-handoff.md)
 
-## Limitations
+## Scope
 
-This work demonstrates synthetic implementation-analysis judgment, traceability, test design, retest decisions, rollback logic, enablement, and support-transition thinking. It does not establish real stakeholder participation, implementation, configuration, platform administration, integration, UAT, deployment, go-live, training, hypercare, support ownership, SLA performance, adoption, savings, ROI, or other business outcomes. See [Limitations](LIMITATIONS.md).
-
+The workflow and eight test cases are modeled. See [Limitations](LIMITATIONS.md) for the distinction between reviewing the evidence and executing a real transition.
