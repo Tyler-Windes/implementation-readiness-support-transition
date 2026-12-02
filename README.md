@@ -30,7 +30,7 @@ One Fulfiller becomes accountable. A field-definition ambiguity later creates `B
 | How were go/no-go, rollback, communication, and smoke checks modeled? | [Cutover and smoke checks](evidence/cutover-go-no-go-rollback-smoke-checks.csv) |
 | How would roles learn the changed process? | [Role-based quick reference](docs/role-based-quick-reference.md) |
 | How would early-life support and handoff work? | [Support runbooks and handoff](docs/support-runbooks-and-handoff.md) |
-| What is the employer-readable narrative? | [Case study](CASE_STUDY.md) |
+| How did the readiness decision lead to the support handoff? | [Case study](CASE_STUDY.md) |
 | What did deterministic checks confirm? | [Validation summary](evidence/validation-summary.json) and [repository readback](evidence/validation-readback.json) |
 
 ## Validate locally
