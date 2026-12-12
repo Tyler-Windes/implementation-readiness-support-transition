@@ -4,6 +4,8 @@ This platform-neutral work sample follows a fictional service request from intak
 
 The separate Jira and Confluence exercise contains ten cases. For UAT-004, I checked both ends of the dependency and corrected the test’s interpretation. For UAT-006, I added the missing source test ID and repeated the field-by-field check. [See both failures and retests](https://tyler-windes.com/irw/evidence.html#failure-and-retest). The [Portfolio case](https://tyler-windes.com/irw/) also exercises the blocker fields a support team needs: owner, reason, next action, and next update.
 
+The saved readback fingerprints the original repository snapshot, including its README. To validate this wording revision, use the readback regeneration command below in a disposable checkout, then run the validator there.
+
 ## What the model changes
 
 - **Two-stage intake:** Stage A blocks submission until five minimum fields are present. Stage B reviews conditional detail only after submission and recalculates completeness after every clarification response.
