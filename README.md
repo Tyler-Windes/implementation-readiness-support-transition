@@ -1,8 +1,8 @@
 # Implementation Readiness & Support Transition
 
-A fictional service request moved through intake, assignment, validation, and handoff. Two of the eight modeled tests initially failed: clarification left the completeness result stale, and closure could bypass a requester decision. The bounded corrections and both passing retests are recorded in the [UAT register](evidence/uat-cases-results.csv) and [defect register](evidence/defect-retests.csv).
+This platform-neutral work sample follows a fictional service request from intake through validation and support handoff. Two of eight modeled cases initially failed. The completeness result stayed stale after clarification, and a request could close before the requester decided. Both passed after bounded corrections. See the [UAT register](evidence/uat-cases-results.csv) and [defect retests](evidence/defect-retests.csv).
 
-This repository is the platform-neutral foundation. The [separate Jira and Confluence case](https://tyler-windes.com/irw/) uses six workflow states and ten separate fictional UAT cases.
+The separate Jira and Confluence exercise contains ten cases. For UAT-004, I checked both ends of the dependency and corrected the test’s interpretation. For UAT-006, I added the missing source test ID and repeated the field-by-field check. [See both failures and retests](https://tyler-windes.com/irw/evidence.html#failure-and-retest). The [Portfolio case](https://tyler-windes.com/irw/) also exercises the blocker fields a support team needs: owner, reason, next action, and next update.
 
 ## What the model changes
 
