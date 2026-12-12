@@ -4,8 +4,6 @@ This platform-neutral work sample follows a fictional service request from intak
 
 The separate Jira and Confluence exercise contains ten cases. For UAT-004, I checked both ends of the dependency and corrected the test’s interpretation. For UAT-006, I added the missing source test ID and repeated the field-by-field check. [See both failures and retests](https://tyler-windes.com/irw/evidence.html#failure-and-retest). The [Portfolio case](https://tyler-windes.com/irw/) also exercises the blocker fields a support team needs: owner, reason, next action, and next update.
 
-The saved readback fingerprints the original repository snapshot, including its README. To validate this wording revision, use the readback regeneration command below in a disposable checkout, then run the validator there.
-
 ## What the model changes
 
 - **Two-stage intake:** Stage A blocks submission until five minimum fields are present. Stage B reviews conditional detail only after submission and recalculates completeness after every clarification response.
@@ -51,11 +49,13 @@ Expected terminal:
 PASS_IMPLEMENTATION_READINESS_SUPPORT_TRANSITION_VALIDATION
 ```
 
-To regenerate the deterministic repository readback:
+Maintainers regenerate the deterministic repository readback after changing validated files.
 
 ```powershell
 pwsh -NoProfile -File ./tools/validate.ps1 -WriteReadback
 ```
+
+The [historical validation readback](https://github.com/Tyler-Windes/implementation-readiness-support-transition/blob/5a5a0a6036f3765282c885fd6c3f068ce28e54a4/evidence/validation-readback.json) records the earlier release snapshot.
 
 ## Scope and authorship
 
